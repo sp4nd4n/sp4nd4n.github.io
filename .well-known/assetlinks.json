@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.spandan.connectpoker",
+        "sha256_cert_fingerprints": ["40:76:22:73:50:00:7F:4B:AD:D3:0E:4F:A5:37:FF:A3:C5:0A:B6:67:62:1E:B5:07:12:40:7A:37:AB:A0:38:8E"]
+      }
+    }]
