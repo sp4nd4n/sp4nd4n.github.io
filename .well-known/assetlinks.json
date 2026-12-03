@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "com.spandan.connectpoker",
-        "sha256_cert_fingerprints": ["D0:62:A4:E6:6C:B9:83:41:8F:06:4F:E6:A6:F7:0D:2E:18:00:D0:9E:93:3E:EF:FC:18:AF:57:BE:3D:7B:10:10"]
+        "sha256_cert_fingerprints": ["F9:63:2C:63:69:DD:26:BC:4F:36:80:20:AF:29:B2:A4:48:6A:C0:11:F9:AE:14:FE:D4:A5:AF:B6:4C:6C:55:E4"]
       }
     }]
